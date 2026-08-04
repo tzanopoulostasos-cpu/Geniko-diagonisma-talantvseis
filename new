@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Γενικό Διαγώνισμα στις Ταλαντώσεις (ΝΕΟ)</title>
+
+    <!-- ===== META TAGS ===== -->
+    <meta name="description" content="Γενικό διαγώνισμα στις ταλαντώσεις για τη Φυσική Λυκείου. Περιλαμβάνει θέματα Α, Β, Γ, Δ με αναλυτικές λύσεις. Ιδανικό για επανάληψη και προετοιμασία στις πανελλαδικές εξετάσεις.">
+    <meta name="keywords" content="ταλαντώσεις, φυσική, διαγώνισμα, λύσεις, αρμονική ταλάντωση, φθίνουσα, εξαναγκασμένη, συντονισμός, ελατήριο, κεκλιμένο επίπεδο, πανελλαδικές">
+    <meta name="author" content="Αναστάσιος Νέζης">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="http://nezistasos.com/diagonisma-talantoseis-neo.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Γενικό Διαγώνισμα στις Ταλαντώσεις (ΝΕΟ)">
+    <meta property="og:description" content="Ολοκληρωμένο διαγώνισμα φυσικής για τις ταλαντώσεις με αναλυτικές λύσεις. Κατάλληλο για προετοιμασία στις πανελλαδικές εξετάσεις.">
+    <meta property="og:url" content="http://nezistasos.com/diagonisma-talantoseis-neo.html">
+    <meta property="og:site_name" content="Nezis Tasos - Φυσική">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Γενικό Διαγώνισμα στις Ταλαντώσεις (ΝΕΟ)">
+    <meta name="twitter:description" content="Ολοκληρωμένο διαγώνισμα φυσικής για τις ταλαντώσεις με αναλυτικές λύσεις.">
+
+    <!-- ===== MathJax Integration for Perfect Math Rendering ===== -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            svg: {
+                fontCache: 'global'
+            }
+        };
+    </script>
+    <script type="text/javascript" id="mathjax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalAudience",
+      "educationalRole": "student",
+      "audienceType": "high school student"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LearningResource",
+      "name": "Γενικό Διαγώνισμα στις Ταλαντώσεις (ΝΕΟ)",
+      "description": "Ολοκληρωμένο διαγώνισμα φυσικής για τις ταλαντώσεις με αναλυτικές λύσεις. Περιλαμβάνει θέματα Α, Β, Γ, Δ με πλήρεις απαντήσεις.",
+      "image": "http://nezistasos.com/images/diagonisma-talantoseis.jpg",
+      "author": {
+        "@type": "Person",
+        "name": "Αναστάσιος Νέζης",
+        "url": "http://nezistasos.com/"
+      },
+      "educationalLevel": "Λύκειο",
+      "subjectOf": {
+        "@type": "Course",
+        "name": "Φυσική Λυκείου - Ταλαντώσεις",
+        "description": "Πλήρες διαγώνισμα φυσικής στις ταλαντώσεις για μαθητές Λυκείου, με θέματα Α, Β, Γ, Δ και αναλυτικές λύσεις.",
+        "provider": {
+          "@type": "Person",
+          "name": "Αναστάσιος Νέζης"
+        }
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "Απλή αρμονική ταλάντωση, φθίνουσα ταλάντωση, εξαναγκασμένη ταλάντωση, συντονισμός"
+      },
+      "keywords": "ταλαντώσεις, φυσική, διαγώνισμα, λύσεις, αρμονική ταλάντωση, φθίνουσα, εξαναγκασμένη, συντονισμός, ελατήριο, κεκλιμένο επίπεδο",
+      "inLanguage": "el",
+      "isAccessibleForFree": true,
+      "timeRequired": "PT2H",
+      "typicalAgeRange": "16-18"
+    }
+    </script>
+
+    <style>
+        /* ===== ΟΛΑ ΤΑ STYLE ΜΕ PREFIX .exam-wrapper ===== */
+        .exam-wrapper * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .exam-wrapper {
+            max-width: 1000px;
+            margin: 0 auto 20px auto !important;
+            background: #ffffff;
+            border-radius: 18px;
+            box-shadow: 0 10px 45px rgba(0, 0, 0, 0.07);
+            padding: 1.2rem 2.5rem 2.8rem 2.5rem !important;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: #1e293b;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* ===== FIX ΓΙΑ ΠΡΟΣΑΡΜΟΓΗ & ΑΝΑΔΙΠΛΩΣΗ ΕΞΙΣΩΣΕΩΝ MATHJAX (ΧΩΡΙΣ SCROLLBAR) ===== */
+        .exam-wrapper mjx-container,
+        .exam-wrapper .MathJax,
+        .exam-wrapper .MathJax_Display {
+            max-width: 100% !important;
+            white-space: normal !important;
+            word-wrap: break-word !important;
+            overflow-x: visible !important;
+            overflow-y: visible !important;
+            padding: 0.3rem 0 !important;
+            vertical-align: middle;
+        }
+        .exam-wrapper mjx-container svg {
+            max-width: 100% !important;
+            height: auto !important;
+        }
+        .exam-wrapper mjx-container[jax="SVG"][display="true"] {
+            display: block;
+            margin: 0.8em 0 !important;
+            max-width: 100% !important;
+        }
+
+        .exam-wrapper .main-title {
+            font-size: 2.4rem !important;
+            font-weight: 800 !important;
+            color: #0f172a !important;
+            text-align: center !important;
+            border-bottom: 4px solid #2563eb !important;
+            padding-bottom: 0.8rem !important;
+            margin-top: 0 !important;
+            margin-bottom: 0.8rem !important;
+            letter-spacing: -0.5px !important;
+            background: transparent !important;
+            box-shadow: none !important;
+            border: none !important;
+        }
+        .exam-wrapper .main-title span {
+            color: #2563eb !important;
+        }
+        .exam-wrapper .subtitle {
+            text-align: center;
+            font-size: 1.05rem;
+            color: #64748b;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            padding: 0 1rem;
+            line-height: 1.6;
+            max-width: 820px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ===== INTERACTIVE TOOLBAR ===== */
+        .exam-wrapper .interactive-toolbar {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+            padding: 0.8rem;
+            background: #f1f5f9;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+        .exam-wrapper .btn-tool {
+            background: #ffffff;
+            color: #1e293b;
+            border: 1px solid #cbd5e1;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .exam-wrapper .btn-tool:hover {
+            background: #2563eb;
+            color: #ffffff;
+            border-color: #2563eb;
+            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
+        }
+        .exam-wrapper .btn-tool.btn-print {
+            background: #059669;
+            color: #ffffff;
+            border-color: #059669;
+        }
+        .exam-wrapper .btn-tool.btn-print:hover {
+            background: #047857;
+        }
+
+        .exam-wrapper h2 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #0f172a;
+            border-bottom: 3px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin: 3rem 0 1.8rem 0;
+            letter-spacing: -0.3px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .exam-wrapper h2::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 28px;
+            background: #2563eb;
+            border-radius: 4px;
+        }
+        .exam-wrapper .question-block {
+            background: #f8fafc;
+            border-radius: 14px;
+            padding: 1.8rem 2.2rem;
+            margin-bottom: 2rem;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease;
+        }
+        .exam-wrapper .question-block:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+        .exam-wrapper .question-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .exam-wrapper .options-list {
+            list-style: none;
+            padding-left: 0;
+            margin: 1rem 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.6rem;
+        }
+        .exam-wrapper .options-list li {
+            background: #ffffff;
+            padding: 0.6rem 1rem;
+            border-radius: 8px;
+            border: 1px solid #e2e8f0;
+            font-weight: 500;
+        }
+        .exam-wrapper .marks {
+            margin-top: 1.2rem;
+            font-size: 0.85rem;
+            color: #475569;
+            font-weight: 600;
+            background: #e2e8f0;
+            display: inline-block;
+            padding: 0.25rem 0.9rem;
+            border-radius: 20px;
+        }
+        .exam-wrapper .figure {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1.2rem;
+            margin: 1.5rem 0;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+        .exam-wrapper .figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 0.5rem 0;
+        }
+        .exam-wrapper .figure .caption {
+            display: block;
+            font-style: normal;
+            color: #64748b;
+            margin-top: 0.5rem;
+            font-size: 0.88rem;
+            font-weight: 500;
+        }
+
+        /* ===== ACCORDION DETAILS ===== */
+        .exam-wrapper details {
+            margin: 1.4rem 0 0.4rem 0;
+            border-radius: 12px;
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+        .exam-wrapper details[open] {
+            border-color: #93c5fd;
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.08);
+        }
+        .exam-wrapper details summary {
+            font-weight: 700;
+            cursor: pointer;
+            padding: 0.95rem 1.2rem;
+            font-size: 0.98rem;
+            color: #1e40af;
+            background: #eff6ff;
+            user-select: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: background 0.2s;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .exam-wrapper details summary:hover {
+            background: #dbeafe;
+        }
+        .exam-wrapper details summary::after {
+            content: '▼';
+            font-size: 0.75rem;
+            color: #2563eb;
+            transition: transform 0.2s ease;
+            display: inline-block;
+        }
+        .exam-wrapper details[open] summary::after {
+            transform: rotate(180deg);
+        }
+
+        /* ===== SOLUTION CONTAINER ===== */
+        .exam-wrapper .solution-body {
+            font-family: inherit;
+            background: #ffffff;
+            padding: 1.4rem 1.6rem;
+            font-size: 0.98rem;
+            color: #0f172a;
+            line-height: 1.8;
+            border-top: 1px solid #e2e8f0;
+            overflow-x: auto;
+        }
+        .exam-wrapper .solution-body p {
+            margin-bottom: 0.8rem;
+        }
+        .exam-wrapper .solution-body ul {
+            padding-left: 1.2rem;
+            margin-bottom: 0.8rem;
+        }
+        .exam-wrapper .answer-badge {
+            display: inline-block;
+            margin-top: 0.8rem;
+            padding: 0.5rem 1rem;
+            background: #f0fdf4;
+            color: #166534;
+            border: 1px solid #bbf7d0;
+            border-radius: 8px;
+            font-weight: 700;
+        }
+
+        /* ===== DOWNLOAD SECTION ===== */
+        .exam-wrapper .download-section {
+            text-align: center;
+            padding: 2.5rem 0 1.5rem 0;
+            border-top: 2px solid #f1f5f9;
+            margin-top: 3rem;
+        }
+        .exam-wrapper .download-section .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            margin-top: 1.2rem;
+        }
+        .exam-wrapper .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 0.85rem 2.2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1rem;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            color: #ffffff;
+        }
+        .exam-wrapper .btn-pdf {
+            background: #ef4444;
+            box-shadow: 0 4px 14px rgba(239, 68, 68, 0.3);
+        }
+        .exam-wrapper .btn-pdf:hover {
+            background: #dc2626;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(239, 68, 68, 0.4);
+        }
+        .exam-wrapper .btn-word {
+            background: #2563eb;
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+        }
+        .exam-wrapper .btn-word:hover {
+            background: #1d4ed8;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4);
+        }
+        .exam-wrapper .footer {
+            text-align: center;
+            padding-top: 1.8rem;
+            margin-top: 1.5rem;
+            border-top: 1px solid #f1f5f9;
+            font-size: 0.92rem;
+            color: #64748b;
+        }
+        .exam-wrapper .footer a {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .exam-wrapper .footer a:hover {
+            text-decoration: underline;
+        }
+        .exam-wrapper .comment-cta {
+            margin: 2.5rem auto 0 auto;
+            max-width: 780px;
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+            border: 1px solid #fcd34d;
+            border-radius: 18px;
+            padding: 1.3rem 1.6rem;
+            box-shadow: 0 4px 15px rgba(217, 119, 6, 0.12);
+            text-align: center;
+        }
+        .exam-wrapper .comment-cta-title {
+            font-size: 1.1rem;
+            font-weight: 800;
+            color: #78350f;
+            margin-bottom: 0.4rem;
+        }
+        .exam-wrapper .comment-cta-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: #92400e;
+        }
+
+        @media (max-width: 700px) {
+            .exam-wrapper {
+                padding: 1.5rem 1.2rem;
+            }
+            .exam-wrapper .question-block {
+                padding: 1.2rem 1.2rem;
+            }
+            .exam-wrapper .main-title {
+                font-size: 1.8rem !important;
+            }
+            .exam-wrapper h2 {
+                font-size: 1.5rem;
+            }
+            .exam-wrapper .options-list {
+                grid-template-columns: 1fr;
+            }
+            .exam-wrapper .download-section .buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .exam-wrapper .btn-download {
+                justify-content: center;
+            }
+        }
+        @media print {
+            .exam-wrapper {
+                box-shadow: none;
+                padding: 0 !important;
+                margin: 0 !important;
+            }
+            .exam-wrapper .interactive-toolbar,
+            .exam-wrapper .download-section,
+            .exam-wrapper .comment-cta {
+                display: none !important;
+            }
+            .exam-wrapper details {
+                border: 1px solid #ccc;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="exam-wrapper">
+<div class="container">
+
+    <!-- ====== ΤΙΤΛΟΣ ====== -->
+    <h1 class="main-title">Γενικό Διαγώνισμα στις <span>Ταλαντώσεις</span> (ΝΕΟ)</h1>
+    <p class="subtitle">"Ισορροπημένο, προσιτό, δίκαιο – για κάθε μαθητή που έχει κατανοήσει σε βάθος το σχολικό βιβλίο. | Του συναδέλφου <span style="color: #c24d2c; font-weight: 600;">Αναστάσιου Νέζης</span>"</p>
+
+    <!-- ====== ΔΙΑΔΡΑΣΤΙΚΗ ΜΠΑΡΑ ΕΡΓΑΛΕΙΩΝ ====== -->
+    <div class="interactive-toolbar">
+        <button type="button" class="btn-tool" onclick="toggleAllDetails(true)">
+            📂 Ανάπτυξη όλων των λύσεων
+        </button>
+        <button type="button" class="btn-tool" onclick="toggleAllDetails(false)">
+            📁 Σύμπτυξη όλων των λύσεων
+        </button>
+        <button type="button" class="btn-tool btn-print" onclick="window.print()">
+            🖨️ Εκτύπωση / Αποθήκευση σε PDF
+        </button>
+    </div>
+
+    <!-- Ετικέτα Διακοπής Blogger (Jump Break / Read More) -->
+    <!--more-->
+
+    <!-- ====== ΘΕΜΑ Α ====== -->
+    <h2>ΘΕΜΑ Α</h2>
+
+    <!-- Α1 -->
+    <div class="question-block">
+        <div class="question-title">Α1.</div>
+        <p>Σε μια απλή αρμονική ταλάντωση, χωρίς αρχική φάση, με περίοδο $T$ και πλάτος $A$, το διανυόμενο διάστημα σε χρόνο $\Delta t = \frac{7T}{4}$ είναι:</p>
+        <ul class="options-list">
+            <li>α) $3{,}5 A$</li>
+            <li>β) $7 A$</li>
+            <li>γ) $14 A$</li>
+            <li>δ) $17{,}5 A$</li>
+        </ul>
+        <div class="marks">Μονάδες 5</div>
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <p>Η ταλάντωση δίνεται χωρίς αρχική φάση ($\phi_0 = 0$), άρα η εξίσωση απομάκρυνσης είναι:</p>
+                $$\displaystyle x(t) = A \sin(\omega t)$$
+                <p>Στην $t = 0$ το σώμα βρίσκεται στη θέση $x = 0$ και κινείται προς τη θετική κατεύθυνση ($v > 0$).</p>
+                <p>Σε κάθε χρονικό διάστημα $\frac{T}{4}$, το σώμα διανύει απόσταση ίση με το πλάτος $A$:</p>
+                <ul>
+                    <li>Περνά από την θετική ακραία θέση ($x = +A$).</li>
+                    <li>Επιστρέφει στη θέση ισορροπίας ($x = 0$).</li>
+                    <li>Φτάνει στην αρνητική ακραία θέση ($x = -A$).</li>
+                </ul>
+                <p>Άρα σε χρόνο $\Delta t = 7 \cdot \frac{T}{4}$ θα διανύσει συνολικό διάστημα:</p>
+                $$\displaystyle S = 7 \cdot A = 7A$$
+                <div class="answer-badge">Σωστή απάντηση: β) 7Α</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- Α2 -->
+    <div class="question-block">
+        <div class="question-title">Α2.</div>
+        <p>Όταν η ταχύτητα και η επιτάχυνση σε μια απλή αρμονική ταλάντωση είναι αντίρροπες, τότε η δυναμική ενέργεια της ταλάντωσης:</p>
+        <ul class="options-list">
+            <li>α) αυξάνεται</li>
+            <li>β) μειώνεται</li>
+            <li>γ) παραμένει σταθερή</li>
+            <li>δ) αυξάνεται ή μειώνεται ανάλογα</li>
+        </ul>
+        <div class="marks">Μονάδες 5</div>
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <p>Στην Α.Α.Τ. η επιτάχυνση κατευθύνεται πάντα προς τη θέση ισορροπίας:</p>
+                $$\displaystyle a = -\omega^2 x$$
+                <p>Η ταχύτητα $v$ έχει την κατεύθυνση της κίνησης του σώματος. Για να είναι η ταχύτητα και η επιτάχυνση αντίρροπες ($\vec{v} \cdot \vec{a} < 0$), το σώμα απομακρύνεται από τη θέση ισορροπίας και κινείται προς μια ακραία θέση. Δηλαδή, η απόλυτη τιμή της απομάκρυνσης $|x|$ αυξάνεται.</p>
+                <p>Η δυναμική ενέργεια της ταλάντωσης δίνεται από τον τύπο:</p>
+                $$\displaystyle U = \frac{1}{2} D x^2$$
+                <p>Καθώς το $|x|$ αυξάνεται, η δυναμική ενέργεια $U$ <strong>αυξάνεται</strong>.</p>
+                <div class="answer-badge">Σωστή απάντηση: α) αυξάνεται</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- Α3 -->
+    <div class="question-block">
+        <div class="question-title">Α3.</div>
+        <p>Σώμα μάζας $m$ εκτελεί απλή αρμονική ταλάντωση δεμένο στο άκρο οριζόντιου ιδανικού ελατηρίου σταθεράς $k$. Αν τετραπλασιάσουμε τη μάζα του σώματος, τότε η συχνότητα της ταλάντωσης του:</p>
+        <ul class="options-list">
+            <li>α) υποδιπλασιάζεται</li>
+            <li>β) υποτετραπλασιάζεται</li>
+            <li>γ) διπλασιάζεται</li>
+            <li>δ) τετραπλασιάζεται</li>
+        </ul>
+        <div class="marks">Μονάδες 5</div>
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <p>Η συχνότητα ιδιοταλάντωσης συστήματος ελατηρίου-μάζας είναι:</p>
+                $$\displaystyle f = \frac{1}{2\pi} \sqrt{\frac{k}{m}}$$
+                <p>Αν η μάζα γινεί $m' = 4m$, η νέα συχνότητα θα είναι:</p>
+                $$\displaystyle f' = \frac{1}{2\pi} \sqrt{\frac{k}{4m}} = \frac{1}{2} \cdot \left(\frac{1}{2\pi} \sqrt{\frac{k}{m}}\right) = \frac{f}{2}$$
+                <p>Άρα η συχνότητα υποδιπλασιάζεται.</p>
+                <div class="answer-badge">Σωστή απάντηση: α) υποδιπλασιάζεται</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- Α4 -->
+    <div class="question-block">
+        <div class="question-title">Α4.</div>
+        <p>Σώμα εκτελεί φθίνουσα αρμονική ταλάντωση με δύναμη απόσβεσης ανάλογη της ταχύτητάς του ($F_{\text{απ}} = -b v$). Το αρχικό πλάτος είναι $A_0$, μετά την 1η περίοδο $A_1$, μετά τη 2η $A_2$ και μετά την 3η $A_3$. Η σχέση που συνδέει τα πλάτη είναι:</p>
+        <ul class="options-list">
+            <li>α) $A_1 = \sqrt{A_2 \cdot A_3}$</li>
+            <li>β) $A_3 = \sqrt{A_1 / A_2}$</li>
+            <li>γ) $A_2 = \sqrt{A_1 \cdot A_3}$</li>
+            <li>δ) $A_3 = \sqrt{A_2 \cdot A_1}$</li>
+        </ul>
+        <div class="marks">Μονάδες 5</div>
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <p>Στη φθίνουσα ταλάντωση με $F_{\text{απ}} = -bv$, τα πλάτη μειώνονται εκθετικά με το χρόνο:</p>
+                $$\displaystyle A(t) = A_0 e^{-\frac{b}{2m} t}$$
+                <p>Για διαδοχικές περιόδους έχουμε:</p>
+                $$\displaystyle A_1 = A_0 e^{-\frac{bT}{2m}}, \quad A_2 = A_0 e^{-\frac{2bT}{2m}}, \quad A_3 = A_0 e^{-\frac{3bT}{2m}}$$
+                <p>Παρατηρούμε ότι ο λόγος διαδοχικών πλατών είναι σταθερός:</p>
+                $$\displaystyle \frac{A_2}{A_1} = \frac{A_3}{A_2} \implies A_2^2 = A_1 \cdot A_3 \implies A_2 = \sqrt{A_1 \cdot A_3}$$
+                <div class="answer-badge">Σωστή απάντηση: γ) $A_2 = \sqrt{A_1 \cdot A_3}$</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- Α5 -->
+    <div class="question-block">
+        <div class="question-title">Α5.</div>
+        <p>Να χαρακτηρίσετε τις προτάσεις ως <strong>Σωστό</strong> ή <strong>Λάθος</strong>:</p>
+        <ul style="list-style-type: lower-greek; padding-left: 1.5rem; margin: 0.8rem 0;">
+            <li>Σε κάθε απλή αρμονική ταλάντωση η δυναμική ενέργεια γίνεται 5-πλάσια της κινητικής, 5 φορές σε κάθε περίοδο.</li>
+            <li>Σύστημα εξαναγκασμένων ταλαντώσεων βρίσκεται σε συντονισμό. Αν αυξήσουμε τη συχνότητα του διεγέρτη το πλάτος της ταλάντωσης θα μειωθεί, ενώ αν μειώσουμε τη συχνότητα του διεγέρτη το πλάτος της ταλάντωσης θα αυξηθεί.</li>
+            <li>Αυξάνοντας τη σταθερά απόσβεσης σε ένα σύστημα εξαναγκασμένων ταλαντώσεων, η συχνότητα στην οποία παρατηρείται ο συντονισμός μειώνεται και το μέγιστο πλάτος κατά τον συντονισμό επίσης μειώνεται.</li>
+            <li>Δύο σώματα ίσων μαζών κρέμονται μαζί από κατακόρυφο ιδανικό ελατήριο σταθεράς $k$ και εκτελούν απλή αρμονική ταλάντωση. Η σταθερά επαναφοράς του συστήματος των δύο σωμάτων είναι $D = k$.</li>
+            <li>Σώμα εκτελεί φθίνουσα αρμονική ταλάντωση με δύναμη απόσβεσης της μορφής $F' = -b v$. Αν κάποια χρονική στιγμή μια θετική θέση είναι θέση ισορροπίας, τότε σε αυτή τη θέση το σώμα πρέπει να έχει αρνητική ταχύτητα.</li>
+        </ul>
+        <div class="marks">Μονάδες 5</div>
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <p><strong>α) Λάθος.</strong> Η σχέση $U = 5K$ ισχύει σε 2 συγκεκριμένες θέσεις ($x = \pm A \sqrt{5/6}$) ανά περίοδο, άρα συμβαίνει συνολικά <strong>4 φορές</strong> σε κάθε περίοδο (2 φορές κινούμενο προς τα δεξιά, 2 προς τα αριστερά).</p>
+                <p><strong>β) Λάθος.</strong> Στον συντονισμό ισχύει $f_{\text{διεγ}} = f_0$ και το πλάτος λαμβάνει τη μέγιστη τιμή του. Είτε αυξήσουμε είτε μειώσουμε τη συχνότητα του διεγέρτη, απομακρυνόμαστε από τη συχνότητα συντονισμού, οπότε το πλάτος <strong>μειώνεται</strong> και στις δύο περιπτώσεις.</p>
+                <p><strong>γ) Σωστό.</strong> Η αύξηση της απόσβεσης μετατοπίζει την κορυφή της καμπύλης συντονισμού προς μικρότερες συχνότητες και ταυτόχρονα μειώνει το μέγιστο πλάτος.</p>
+                <p><strong>δ) Σωστό.</strong> Η σταθερά επαναφοράς εξαρτάται αποκλειστικά από το ελατήριο στην κατακόρυφη ταλάντωση, άρα $D = k$.</p>
+                <p><strong>ε) Σωστό.</strong> Στη θέση ισορροπίας η συνισταμένη δύναμη είναι μηδέν: $\Sigma F = 0 \implies F_{\text{επαν}} + F_{\text{αποσβ}} = 0 \implies -D x - b v = 0 \implies v = -\frac{D}{b} x$. Αν $x > 0$, τότε αναγκαστικά $v < 0$.</p>
+            </div>
+        </details>
+    </div>
+
+    <!-- ====== ΘΕΜΑ Β ====== -->
+    <h2>ΘΕΜΑ Β</h2>
+
+    <!-- Β1 -->
+    <div class="question-block">
+        <div class="question-title">Β1.</div>
+        <p>Σώμα $\Sigma$, μάζας $m$, είναι δεμένο στο άνω άκρο κατακόρυφου ιδανικού ελατηρίου σταθεράς $k$. Στο πάνω μέρος του σώματος $\Sigma$ δένουμε αβαρές και μη εκτατό νήμα, το οποίο –μέσω ιδανικής τροχαλίας– καταλήγει σε σώμα $\Sigma_1$, μάζας $m_1 = \frac{m}{2}$ (Σχήμα 1). Κόβουμε το νήμα και το σώμα $\Sigma$ ξεκινά κατακόρυφη απλή αρμονική ταλάντωση, πλάτους $A_1$.</p>
+        <p>Σε δεύτερο πείραμα, το άκρο του νήματος καταλήγει –μέσω ιδανικής τροχαλίας– σε σώμα $\Sigma_2$, μάζας $m_2 = 2m$. Κόβουμε το νήμα και το σώμα $\Sigma$ ξεκινά κατακόρυφη απλή αρμονική ταλάντωση, πλάτους $A_2$. Ο λόγος των πλατών $\frac{A_1}{A_2}$ είναι:</p>
+        <ul class="options-list">
+            <li>i. $\frac{1}{2}$</li>
+            <li>ii. $\frac{1}{4}$</li>
+            <li>iii. $\frac{1}{8}$</li>
+        </ul>
+        <div class="marks">Μονάδες 2 + 6</div>
+
+        <div class="figure">
+            <img src="https://i.imgur.com/Mdj7roh.png" alt="Εκφώνηση Β1: διάταξη ελατηρίου – τροχαλίας – σωμάτων" style="max-width: 280px;">
+            <span class="caption">Σχήμα 1: Διάταξη ελατηρίου – τροχαλίας – σωμάτων.</span>
+        </div>
+
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin: 0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/BRqJ8dX.png" alt="Λύση Β1: Αναλυτικό διάγραμμα δυνάμεων" style="max-width: 100%;">
+                    <span class="caption">Αναλυτική απεικόνιση των δύο περιπτώσεων ισορροπίας.</span>
+                </div>
+                <p><strong>1η Περίπτωση ($m_1 = \frac{m}{2}$):</strong></p>
+                <p>Στη θέση αρχικής ισορροπίας του $\Sigma$ πριν κοπεί το νήμα:</p>
+                $$\displaystyle T_1 = m_1 g = \frac{mg}{2}$$
+                $$\displaystyle \Sigma F = 0 \implies k x_1 + T_1 - mg = 0 \implies k x_1 = mg - \frac{mg}{2} = \frac{mg}{2} \implies x_1 = \frac{mg}{2k}$$
+                <p>Όταν κόβεται το νήμα, η νέα θέση ισορροπίας απέχει $\Delta \ell = \frac{mg}{k}$ από το φυσικό μήκος. Το σώμα αφήνεται από τη θέση $x_1$ με μηδενική ταχύτητα, άρα αυτή αποτελεί ακραία θέση της Α.Α.Τ. Το πλάτος $A_1$ είναι:</p>
+                $$\displaystyle A_1 = |\Delta \ell - x_1| = \left| \frac{mg}{k} - \frac{mg}{2k} \right| = \frac{mg}{2k}$$
+
+                <p><strong>2η Περίπτωση ($m_2 = 2m$):</strong></p>
+                <p>Πριν κοπεί το νήμα:</p>
+                $$\displaystyle T_2 = m_2 g = 2mg$$
+                $$\displaystyle \Sigma F = 0 \implies T_2 - mg - k x_2 = 0 \implies k x_2 = 2mg - mg = mg \implies x_2 = \frac{mg}{k}$$
+                <p>Όταν κόβεται το νήμα, το πλάτος $A_2$ ισούται με την απόσταση της θέσης εκκίνησης από τη νέα Θ.Ι.:</p>
+                $$\displaystyle A_2 = \Delta \ell + x_2 = \frac{mg}{k} + \frac{mg}{k} = \frac{2mg}{k}$$
+
+                <p><strong>Λόγος πλατών:</strong></p>
+                $$\displaystyle \frac{A_1}{A_2} = \frac{\frac{mg}{2k}}{\frac{2mg}{k}} = \frac{1}{4}$$
+                <div class="answer-badge">Σωστή απάντηση: ii) $\frac{1}{4}$</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- Β2 -->
+    <div class="question-block">
+        <div class="question-title">Β2.</div>
+        <p>Σώμα μάζας $m_1 = 2m$ είναι δεμένο στο άνω άκρο κατακόρυφου ελατηρίου σταθεράς $k$. Πάνω στο σώμα $m_1$ τοποθετείται σώμα μάζας $m_2 = m$ και το σύστημα ισορροπεί. Από ύψος $h$ πάνω από το $m_2$ αφήνεται σώμα μάζας $m_3 = 3m$, το οποίο συγκρούεται ελαστικά και ακαριαία με το σύστημα $m_1–m_2$. Μετά την κρούση, το $m_3$ απομακρύνεται και το σύστημα εκτελεί ΑΑΤ με $D = k$.</p>
+        <p>Να βρεθεί το μέγιστο ύψος $h$ ώστε το $m_2$ να μην χάσει επαφή με το $m_1$.</p>
+        <ul class="options-list">
+            <li>i. $h = \frac{3mg}{2k}$</li>
+            <li>ii. $h = \frac{3mg}{k}$</li>
+            <li>iii. $h = \frac{mg}{2k}$</li>
+        </ul>
+        <div class="marks">Μονάδες 2 + 7</div>
+
+        <div class="figure">
+            <img src="https://i.imgur.com/dCTaSY4.png" alt="Εκφώνηση Β2" style="max-width: 180px;">
+            <span class="caption">Σχήμα 2: Διάταξη ελατηρίου με $m_1$, $m_2$ και $m_3$.</span>
+        </div>
+
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <p><strong>1. Ταχύτητα του $m_3$ πριν την κρούση:</strong></p>
+                $$\displaystyle v_3 = \sqrt{2gh}$$
+                <p><strong>2. Ελαστική κρούση:</strong></p>
+                <p>Η μάζα του προσπίπτοντος σώματος είναι $m_3 = 3m$ και η συνολική μάζα του συστήματος στόχου είναι $m_{12} = m_1 + m_2 = 2m + m = 3m$. Εφόσον οι μάζες είναι ίσες, στην κεντρική ελαστική κρούση <strong>ανταλλάσσουν ταχύτητες</strong>. Άρα αμέσως μετά την κρούση το σύστημα αποκτά ταχύτητα:</p>
+                $$\displaystyle V = v_3 = \sqrt{2gh}$$
+                <p><strong>3. Πλάτος ταλάντωσης:</strong></p>
+                <p>Επειδή η κρούση γίνεται στη θέση ισορροπίας, η ταχύτητα $V$ είναι η μέγιστη ταχύτητα της Α.Α.Τ.:</p>
+                $$\displaystyle V = v_{\max} = \omega A \implies A = \frac{V}{\omega} = \frac{\sqrt{2gh}}{\sqrt{\frac{k}{3m}}}$$
+
+                <p><strong>4. Συνθήκη μη απώλειας επαφής:</strong></p>
+                <p>Το σώμα $m_2$ τείνει να χάσει την επαφή του στην άνω ακραία θέση της ταλάντωσης, όταν η επιτάχυνση προς τα κάτω φτάσει την τιμή $g$ (οπότε η δύναμη επαφής μηδενίζεται):</p>
+                $$\displaystyle a_{\max} \le g \implies \omega^2 A \le g \implies A \le \frac{g}{\omega^2} = \frac{(m_1 + m_2)g}{k} = \frac{3mg}{k}$$
+                <p>Αντικαθιστώντας το $A$:</p>
+                $$\displaystyle \frac{\sqrt{2gh}}{\sqrt{\frac{k}{3m}}} \le \frac{3mg}{k} \implies \sqrt{2gh} \le \frac{3mg}{k} \cdot \sqrt{\frac{k}{3m}} \implies 2gh \le \frac{3mg}{k} \implies h \le \frac{3mg}{2k}$$
+                <div class="answer-badge">Σωστή απάντηση: i) $h = \frac{3mg}{2k}$</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- Β3 -->
+    <div class="question-block">
+        <div class="question-title">Β3.</div>
+        <p>Στο Σχήμα 3 φαίνεται διάταξη συντονισμού. Ο διεγέρτης έχει συχνότητα $f_{\delta}$ που αυξάνεται σταδιακά. Παρατηρούμε ότι:</p>
+        <ul style="margin: 0.5rem 0 0.8rem 1.2rem;">
+            <li>Για $f_1$ και $f_2$ (με $f_2 > f_1$) το πλάτος είναι ίδιο: $A_1 = A_2$.</li>
+            <li>Για $f_3$ και $f_4$ (με $f_4 > f_3$) το πλάτος είναι ίδιο: $A_3 = A_4$.</li>
+            <li>Ισχύει $A_3 > A_1$.</li>
+        </ul>
+        <p>Ποια σχέση ισχύει;</p>
+        <ul class="options-list">
+            <li>i. $f_2 - f_1 > f_4 - f_3$</li>
+            <li>ii. $f_2 - f_1 = f_4 - f_3$</li>
+            <li>iii. $f_2 - f_1 < f_4 - f_3$</li>
+        </ul>
+        <div class="marks">Μονάδες 2 + 6</div>
+
+        <div class="figure">
+            <img src="https://i.imgur.com/i2QOKsp.png" alt="Εκφώνηση Β3" style="max-width: 220px;">
+            <span class="caption">Σχήμα 3: Διάταξη συντονισμού.</span>
+        </div>
+
+        <details>
+            <summary>Δείτε την αναλυτική λύση</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin: 0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/evNP0rr.jpeg" alt="Λύση Β3: Διάγραμμα πλάτους-συχνότητας" style="max-width: 100%;">
+                    <span class="caption">Καμπύλη συντονισμού εξαναγκασμένης ταλάντωσης.</span>
+                </div>
+                <p>Η καμπύλη συντονισμού $A = f(f_{\delta})$ παρουσιάζει μέγιστο στη συχνότητα συντονισμού $f_0$. Καθώς πλησιάζουμε τη συχνότητα $f_0$, το πλάτος αυξάνεται και η κλίση της καμπύλης γίνεται πιο απότομη.</p>
+                <p>Εφόσον $A_3 > A_1$, οι συχνότητες $f_3$ και $f_4$ αντιστοιχούν σε μεγαλύτερο πλάτος, άρα βρίσκονται <strong>πλησιέστερα</strong> στη συχνότητα συντονισμού $f_0$ από ό,τι οι συχνότητες $f_1$ και $f_2$.</p>
+                <p>Συνεπώς, το εύρος συχνοτήτων $\Delta f_{34} = f_4 - f_3$ είναι μικρότερο από το εύρος $\Delta f_{12} = f_2 - f_1$:</p>
+                $$\displaystyle f_2 - f_1 > f_4 - f_3$$
+                <div class="answer-badge">Σωστή απάντηση: i) $f_2 - f_1 > f_4 - f_3$</div>
+            </div>
+        </details>
+    </div>
+
+    <!-- ====== ΘΕΜΑ Γ ====== -->
+    <h2>ΘΕΜΑ Γ</h2>
+
+    <!-- Γ1 -->
+    <div class="question-block">
+        <div class="question-title">Γ1.</div>
+        <p>Σώμα μάζας $M = 2\text{ kg}$ είναι δεμένο σε ιδανικό ελατήριο σταθεράς $k = 100\text{ N/m}$, πάνω σε λείο κεκλιμένο επίπεδο γωνίας $\phi = 30^\circ$. Το ελατήριο είναι αρχικά συσπειρωμένο κατά $d = 0{,}4\text{ m}$ από το φυσικό του μήκος. Αφήνουμε το σώμα ελεύθερο και εκτελεί ΑΑΤ με $D = k$.</p>
+        <p>Να βρεθούν:<br>
+        • το πλάτος της ταλάντωσης<br>
+        • η ενέργεια της ταλάντωσης</p>
+        <div class="marks">Μονάδες 5</div>
+
+        <div class="figure">
+            <img src="https://i.imgur.com/Mrxki1N.jpeg" alt="Εκφώνηση Θέματος Γ" style="max-width: 100%;">
+            <span class="caption">Σχήμα 4: Σώμα σε κεκλιμένο επίπεδο.</span>
+        </div>
+
+        <details>
+            <summary>Αναλυτική λύση Γ1</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin:0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/BnYWJlR.png" alt="Λύση Γ1" style="max-width: 100%;">
+                    <span class="caption">Θέση ισορροπίας του σώματος στο κεκλιμένο επίπεδο.</span>
+                </div>
+                <p><strong>1. Θέση Ισορροπίας (Θ.Ι.):</strong></p>
+                $$\displaystyle \Sigma F_x = 0 \implies k x_1 = M g \sin\phi \implies x_1 = \frac{M g \sin\phi}{k} = \frac{2 \cdot 10 \cdot 0{,}5}{100} = 0{,}1\text{ m}$$
+                <p><strong>2. Πλάτος $A$:</strong></p>
+                <p>Επειδή το σώμα αφήνεται ελεύθερο ($v = 0$) από θέση συσπείρωσης $d = 0{,}4\text{ m}$, η θέση αυτή είναι ακραία. Η απόσταση της ακραίας θέσης από τη Θ.Ι. είναι το πλάτος:</p>
+                $$\displaystyle A = d - x_1 = 0{,}4\text{ m} - 0{,}1\text{ m} = 0{,}3\text{ m}$$
+                <p><strong>3. Ενέργεια Ταλάντωσης $E$:</strong></p>
+                $$\displaystyle E = \frac{1}{2} k A^2 = \frac{1}{2} \cdot 100 \cdot (0{,}3)^2 = 4{,}5\text{ J}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Γ2 -->
+    <div class="question-block">
+        <div class="question-title">Γ2.</div>
+        <p>Όταν το σώμα περνά για 1η φορά από τη Θέση Ισορροπίας, να βρεθούν οι ρυθμοί μεταβολής:</p>
+        <p>i. της κινητικής ενέργειας<br>
+        ii. της δυναμικής ενέργειας της ταλάντωσης<br>
+        iii. της βαρυτικής δυναμικής ενέργειας<br>
+        iv. της δυναμικής ενέργειας του ελατηρίου</p>
+        <div class="marks">Μονάδες 6</div>
+
+        <details>
+            <summary>Αναλυτική λύση Γ2</summary>
+            <div class="solution-body">
+                <p>Στη Θέση Ισορροπίας ισχύει $x = 0$ και η ταχύτητα είναι μέγιστη:</p>
+                $$\displaystyle v_{\max} = \omega A = \sqrt{\frac{k}{M}} A = \sqrt{\frac{100}{2}} \cdot 0{,}3 = 5\sqrt{2} \cdot 0{,}3 = 1{,}5\sqrt{2}\text{ m/s}$$
+                <p><strong>i. Ρυθμός μεταβολής κινητικής ενέργειας:</strong></p>
+                $$\displaystyle \frac{dK}{dt} = \Sigma F \cdot v = (-D x) \cdot v = 0 \cdot v = 0\text{ J/s}$$
+                <p><strong>ii. Ρυθμός μεταβολής δυναμικής ενέργειας ταλάντωσης:</strong></p>
+                $$\displaystyle \frac{dU}{dt} = -\frac{dK}{dt} = 0\text{ J/s}$$
+                <p><strong>iii. Ρυθμός μεταβολής βαρυτικής δυναμικής ενέργειας:</strong></p>
+                $$\displaystyle \frac{dU_g}{dt} = M g v_y = M g v \sin\phi = 2 \cdot 10 \cdot 1{,}5\sqrt{2} \cdot 0{,}5 = 15\sqrt{2}\text{ J/s}$$
+                <p><strong>iv. Ρυθμός μεταβολής δυναμικής ενέργειας ελατηρίου:</strong></p>
+                $$\displaystyle \frac{dU_{\text{el}}}{dt} = -F_{\text{ελ}} \cdot v = -(k x_1) \cdot v = -100 \cdot 0{,}1 \cdot 1{,}5\sqrt{2} = -15\sqrt{2}\text{ J/s}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Γ3 -->
+    <div class="question-block">
+        <div class="question-title">Γ3.</div>
+        <p>Όταν το σώμα περνά από το Φυσικό Μήκος του ελατηρίου, να βρεθεί η ταχύτητά του.</p>
+        <div class="marks">Μονάδες 4</div>
+
+        <details>
+            <summary>Αναλυτική λύση Γ3</summary>
+            <div class="solution-body">
+                <p>Το Φυσικό Μήκος απέχει από τη Θ.Ι. απόσταση $x = x_1 = 0{,}1\text{ m}$.</p>
+                <p>Από την Αρχή Διατήρησης της Ενέργειας Ταλάντωσης:</p>
+                $$\displaystyle E = K + U \implies \frac{1}{2} k A^2 = \frac{1}{2} M v^2 + \frac{1}{2} k x_1^2$$
+                $$\displaystyle 4{,}5 = \frac{1}{2} \cdot 2 \cdot v^2 + \frac{1}{2} \cdot 100 \cdot (0{,}1)^2 \implies 4{,}5 = v^2 + 0{,}5 \implies v^2 = 4 \implies v = 2\text{ m/s}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Γ4 -->
+    <div class="question-block">
+        <div class="question-title">Γ4.</div>
+        <p>Στη θέση ΦΜ το σώμα συγκρούεται πλαστικά με βλήμα μάζας $m$, που κινείται αντίρροπα με $v_2 = 4\text{ m/s}$. Το συσσωμάτωμα ακινητοποιείται στιγμιαία. Να βρεθεί η μάζα $m$.</p>
+        <div class="marks">Μονάδες 4</div>
+
+        <details>
+            <summary>Αναλυτική λύση Γ4</summary>
+            <div class="solution-body">
+                <p>Αρχή Διατήρησης της Ορμής κατά την κρούση:</p>
+                $$\displaystyle \vec{p}_{\text{αρχ}} = \vec{p}_{\text{τελ}} \implies M v_1 - m v_2 = (M + m) \cdot 0$$
+                $$\displaystyle M v_1 = m v_2 \implies 2 \cdot 2 = m \cdot 4 \implies m = 1\text{ kg}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Γ5 -->
+    <div class="question-block">
+        <div class="question-title">Γ5.</div>
+        <p>Το συσσωμάτωμα εκτελεί νέα ΑΑΤ με $D = k$. Να βρεθεί η συνάρτηση της ταχύτητας και να σχεδιαστεί η γραφική παράσταση για μία περίοδο.</p>
+        <div class="marks">Μονάδες 5</div>
+
+        <details>
+            <summary>Αναλυτική λύση Γ5</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin:0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/XuZYKt0.jpeg" alt="Λύση Γ5" style="max-width: 100%;">
+                    <span class="caption">Γραφική παράσταση ταχύτητας συσσωματώματος.</span>
+                </div>
+                <p>Νέα μάζα συστήματος $M' = M + m = 3\text{ kg}$.</p>
+                <p>Νέα θέση ισορροπίας απέχει από το Φ.Μ.:</p>
+                $$\displaystyle x_2 = \frac{M' g \sin\phi}{k} = \frac{3 \cdot 10 \cdot 0{,}5}{100} = 0{,}15\text{ m}$$
+                <p>Επειδή το συσσωμάτωμα ακινητοποιείται στο Φ.Μ., η θέση αυτή είναι η άνω ακραία της νέας ταλάντωσης, άρα το νέο πλάτος είναι $A' = x_2 = 0{,}15\text{ m}$.</p>
+                <p>Νέα γωνιακή συχνότητα:</p>
+                $$\displaystyle \omega' = \sqrt{\frac{k}{M'}} = \sqrt{\frac{100}{3}} = \frac{10\sqrt{3}}{3}\text{ rad/s}$$
+                <p>Η εξίσωση της ταχύτητας (με αρχική φάση $\phi_0 = \frac{\pi}{2}$ αφού ξεκινά από θετικό άκρο):</p>
+                $$\displaystyle v(t) = \omega' A' \cos\left(\omega' t + \frac{\pi}{2}\right) = -\frac{\sqrt{3}}{2} \sin\left(\frac{10\sqrt{3}}{3} t\right)\text{ (S.I.)}$$
+                <p>Περίοδος $T' = \frac{2\pi}{\omega'} = \frac{\pi\sqrt{3}}{5}\text{ s}$.</p>
+            </div>
+        </details>
+    </div>
+
+    <!-- ====== ΘΕΜΑ Δ ====== -->
+    <h2>ΘΕΜΑ Δ</h2>
+
+    <!-- Δ1 -->
+    <div class="question-block">
+        <div class="question-title">Δ1.</div>
+        <p>Δύο ιδανικά ελατήρια σταθερών $k_1 = 300\text{ N/m}$ και $k_2 = 100\text{ N/m}$ είναι στερεωμένα το ένα στο δάπεδο και το άλλο στην οροφή. Οι άξονές τους συμπίπτουν στην ίδια κατακόρυφο. Τα ελεύθερα άκρα τους απέχουν $S = 0{,}2\text{ m}$ όταν έχουν το φυσικό τους μήκος. Σε αυτά δένουμε σώμα μάζας $m = 6\text{ kg}$ (Σχήμα 6). Να αποδειχθεί ότι στη θέση ισορροπίας το ελατήριο $k_2$ δεν παραμορφώνεται.</p>
+        <div class="marks">Μονάδες 4</div>
+
+        <div class="figure">
+            <img src="https://i.imgur.com/b8UqMx3.png" alt="Εκφώνηση Θέματος Δ" style="max-width: 100px;">
+            <span class="caption">Σχήμα 6: Διάταξη με δύο κατακόρυφα ελατήρια.</span>
+        </div>
+
+        <details>
+            <summary>Αναλυτική λύση Δ1</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin:0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/UNAf8Fi.png" alt="Λύση Δ1" style="max-width: 100%;">
+                    <span class="caption">Ισορροπία σώματος στο άνω ελατήριο.</span>
+                </div>
+                <p>Αν κρεμάσουμε το σώμα μόνο από το πάνω ελατήριο $k_1$, η επιμήκυνση ισορροπίας $\Delta l_1$ είναι:</p>
+                $$\displaystyle k_1 \Delta l_1 = m g \implies \Delta l_1 = \frac{m g}{k_1} = \frac{6 \cdot 10}{300} = 0{,}2\text{ m}$$
+                <p>Επειδή η επιμήκυνση αυτή ισούται ακριβώς με την απόσταση $S = 0{,}2\text{ m}$, το σώμα ακουμπά ακριβώς στο ελεύθερο άκρο του κάτω ελατηρίου $k_2$ χωρίς να το παραμορφώνει ($\Delta l_2 = 0$). Συνεπώς, στη θέση ισορροπίας το $k_2$ βρίσκεται στο φυσικό του μήκος.</p>
+            </div>
+        </details>
+    </div>
+
+    <!-- Δ2 -->
+    <div class="question-block">
+        <div class="question-title">Δ2.</div>
+        <p>Από τη θέση ισορροπίας εκτρέπουμε το σώμα κατά $d = 0{,}2\text{ m}$ προς τα πάνω και το αφήνουμε. Να αποδειχθεί ότι εκτελεί ΑΑΤ και να βρεθεί η συχνότητα.</p>
+        <div class="marks">Μονάδες 5</div>
+
+        <details>
+            <summary>Αναλυτική λύση Δ2</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin:0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/pw6W1xH.png" alt="Λύση Δ2" style="max-width: 100%;">
+                    <span class="caption">Διάγραμμα δυνάμεων σε τυχαία θέση απομάκρυνσης $x$.</span>
+                </div>
+                <p>Θεωρούμε τυχαία θέση $x$ πάνω από τη Θ.Ι. Η συνισταμένη δύναμη είναι:</p>
+                $$\displaystyle \Sigma F = F_{1} - F_{2} - mg = k_1(\Delta l_1 - x) - k_2 x - mg$$
+                $$\displaystyle \Sigma F = k_1 \Delta l_1 - k_1 x - k_2 x - mg$$
+                <p>Επειδή $k_1 \Delta l_1 = mg$:</p>
+                $$\displaystyle \Sigma F = -(k_1 + k_2) x$$
+                <p>Άρα η κίνηση είναι ΑΑΤ με σταθερά επαναφοράς $D = k_1 + k_2 = 300 + 100 = 400\text{ N/m}$.</p>
+                <p>Η συχνότητα είναι:</p>
+                $$\displaystyle f = \frac{1}{2\pi} \sqrt{\frac{D}{m}} = \frac{1}{2\pi} \sqrt{\frac{400}{6}} \approx 1{,}30\text{ Hz}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Δ3 -->
+    <div class="question-block">
+        <div class="question-title">Δ3.</div>
+        <p>Να βρεθεί η εξίσωση της επιτάχυνσης και να σχεδιαστεί η γραφική παράσταση για $t$ από $0$ έως $2T$.</p>
+        <div class="marks">Μονάδες 5</div>
+
+        <details>
+            <summary>Αναλυτική λύση Δ3</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin:0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/hbu2RG8.png" alt="Λύση Δ3" style="max-width: 100%;">
+                    <span class="caption">Γραφική παράσταση επιτάχυνσης σε συνάρτηση με τον χρόνο.</span>
+                </div>
+                <p>Πλάτος $A = d = 0{,}2\text{ m}$, γωνιακή συχνότητα $\omega = \sqrt{\frac{D}{m}} = \sqrt{\frac{400}{6}} = \frac{20}{\sqrt{6}}\text{ rad/s}$.</p>
+                <p>Για $t = 0$, $x = +A \implies \phi_0 = \frac{\pi}{2}$.</p>
+                $$\displaystyle a(t) = -\omega^2 A \sin\left(\omega t + \frac{\pi}{2}\right) = -\omega^2 A \cos(\omega t)$$
+                $$\displaystyle a(t) = -\left(\frac{400}{6}\right) \cdot 0{,}2 \cos(8{,}16 t) = -13{,}33 \cos(8{,}16 t)\text{ (S.I.)}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Δ4 -->
+    <div class="question-block">
+        <div class="question-title">Δ4.</div>
+        <p>Όταν το σώμα περνά από θέση με απομάκρυνση $x' = +0{,}1\text{ m}$ κινούμενο προς τα κάτω, να βρεθούν:</p>
+        <p>i. η κινητική ενέργεια<br>
+        ii. ο ρυθμός μεταβολής της κινητικής ενέργειας<br>
+        iii. ο ρυθμός μεταβολής της δυναμικής ενέργειας του ελατηρίου $k_1$</p>
+        <div class="marks">Μονάδες 7</div>
+
+        <details>
+            <summary>Αναλυτική λύση Δ4</summary>
+            <div class="solution-body">
+                <p><strong>i. Κινητική Ενέργεια:</strong></p>
+                $$\displaystyle E = K + U \implies \frac{1}{2} D A^2 = K + \frac{1}{2} D x'^2 \implies K = \frac{1}{2} D (A^2 - x'^2)$$
+                $$\displaystyle K = \frac{1}{2} \cdot 400 \cdot (0{,}2^2 - 0{,}1^2) = 200 \cdot (0{,}04 - 0{,}01) = 6\text{ J}$$
+
+                <p><strong>ii. Ρυθμός μεταβολής κινητικής ενέργειας:</strong></p>
+                <p>Η ταχύτητα στη θέση αυτή (με κατεύθυνση προς τα κάτω, $v < 0$):</p>
+                $$\displaystyle K = \frac{1}{2} m v^2 \implies 6 = \frac{1}{2} \cdot 6 \cdot v^2 \implies |v| = \sqrt{2}\text{ m/s} \implies v = -\sqrt{2}\text{ m/s}$$
+                $$\displaystyle \frac{dK}{dt} = \Sigma F \cdot v = (-D x') \cdot v = (-400 \cdot 0{,}1) \cdot (-\sqrt{2}) = +40\sqrt{2}\text{ J/s}$$
+
+                <p><strong>iii. Ρυθμός μεταβολής δυναμικής ενέργειας $k_1$:</strong></p>
+                <p>Η παραμόρφωση του $k_1$ στη θέση αυτή είναι $y_1 = \Delta l_1 - x' = 0{,}2 - 0{,}1 = 0{,}1\text{ m}$.</p>
+                $$\displaystyle \frac{dU_1}{dt} = F_1 \cdot |v| = k_1 y_1 |v| = 300 \cdot 0{,}1 \cdot \sqrt{2} = 30\sqrt{2}\text{ J/s}$$
+            </div>
+        </details>
+    </div>
+
+    <!-- Δ5 -->
+    <div class="question-block">
+        <div class="question-title">Δ5.</div>
+        <p>Να βρεθεί η δύναμη του ελατηρίου $k_2$ ως συνάρτηση της απομάκρυνσης $x$ και να σχεδιαστεί η γραφική παράσταση.</p>
+        <div class="marks">Μονάδες 4</div>
+
+        <details>
+            <summary>Αναλυτική λύση Δ5</summary>
+            <div class="solution-body">
+                <div class="figure" style="border:none; margin:0 0 1rem 0; padding:0;">
+                    <img src="https://i.imgur.com/y8Fiwhy.jpeg" alt="Λύση Δ5" style="max-width: 100%;">
+                    <span class="caption">Δύναμη ελατηρίου $k_2$ σε συνάρτηση με την απομάκρυνση.</span>
+                </div>
+                <p>Επειδή στη Θ.Ι. ($x = 0$) το ελατήριο $k_2$ έχει το φυσικό του μήκος, για κάθε απομάκρυνση $x$ η παραμόρφωση του ελατηρίου ισούται με $x$:</p>
+                $$\displaystyle F_2(x) = -k_2 x = -100 x\text{ (S.I.)}, \quad \mu \epsilon \quad -0{,}2\text{ m} \le x \le 0{,}2\text{ m}$$
+                <p>Η γραφική παράσταση είναι ευθύγραμμο τμήμα που διέρχεται από την αρχή των αξόνων με κλίση $-100\text{ N/m}$.</p>
+            </div>
+        </details>
+    </div>
+
+    <!-- ====== COMMENT CTA ====== -->
+    <div class="comment-cta">
+        <div class="comment-cta-title">✍️ Εσείς πώς θα το λύνατε;</div>
+        <div class="comment-cta-text">
+            Αν βρήκατε διαφορετική προσέγγιση, εναλλακτική λύση ή κάποιο «λεπτό σημείο» του διαγωνίσματος, γράψτε το στα <b>σχόλια</b>. Συχνά μια διαφορετική οπτική φωτίζει καλύτερα τη φυσική ιδέα.
+        </div>
+    </div>
+
+    <!-- ====== ΚΟΥΜΠΙΑ ΛΗΨΗΣ ====== -->
+    <div class="download-section">
+        <p style="font-size: 1.1rem; font-weight: 700; color: #0f172a;">Κατεβάστε το διαγώνισμα</p>
+        <div class="buttons">
+            <a href="https://drive.google.com/file/d/18zw8dWmvOsLDdo1_g0QMYpeiH5RA6O-k/view" class="btn-download btn-pdf" target="_blank">
+                📄 Κατεβάστε σε PDF
+            </a>
+            <a href="https://docs.google.com/document/d/1U_bVUWoUMLQeuEDzStzoKtEC6ew4XnKg/edit?usp=sharing&ouid=101935487679823763114&rtpof=true&sd=true" class="btn-download btn-word" target="_blank">
+                📝 Κατεβάστε σε Word
+            </a>
+        </div>
+    </div>
+
+    <!-- ====== FOOTER ====== -->
+    <div class="footer">
+        <p><strong>Δημιουργία:</strong> Αναστάσιος Νέζης | <a href="http://nezistasos.com/" target="_blank">nezistasos.com</a></p>
+        <p><strong>Επιμέλεια Ανάρτησης:</strong> Τάσος Τζανόπουλος | <a href="https://httpmyphysics.blogspot.com/" target="_blank">httpmyphysics.blogspot.com</a></p>
+    </div>
+
+</div> <!-- ΚΛΕΙΣΙΜΟ .container -->
+</div> <!-- ΚΛΕΙΣΙΜΟ .exam-wrapper -->
+
+<script>
+    function toggleAllDetails(openState) {
+        const detailsElements = document.querySelectorAll('.exam-wrapper details');
+        detailsElements.forEach(detail => {
+            detail.open = openState;
+        });
+    }
+</script>
+
+</body>
+</html>
